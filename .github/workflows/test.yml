@@ -24,7 +24,8 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
-          python-version: "3.13"
+          # pytest-homeassistant-custom-component after 0.13.316 requires 3.14.
+          python-version: "3.14"
 
       - name: Install dependencies
         run: pip install .[test]
