@@ -20,7 +20,9 @@ dependencies = []
 test = [
     "pytest>=8.0",
     "pytest-asyncio>=0.23",
-    "pytest-homeassistant-custom-component>=0.13",
+    # Pinned: an open floor makes pip backtrack through hundreds of releases.
+    # Dependabot bumps it.
+    "pytest-homeassistant-custom-component==0.13.375",
 ]
 
 [tool.ruff]
