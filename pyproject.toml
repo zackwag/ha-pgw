@@ -12,9 +12,9 @@ requires-python = ">=3.12"
 authors = [
     {name = "zackwag"},
 ]
-dependencies = [
-    "pgw-api==1.4.2",
-]
+# pgw-api is pinned only in custom_components/pgw/manifest.json, which is what
+# Home Assistant installs; CI installs from there too, so there's one pin to bump.
+dependencies = []
 
 [project.optional-dependencies]
 test = [
