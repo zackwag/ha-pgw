@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.5](https://github.com/zackwag/ha-pgw/compare/v1.4.4...v1.4.5) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** bump pgw-api from 1.4.0 to 1.4.2 ([#28](https://github.com/zackwag/ha-pgw/issues/28)) ([008c554](https://github.com/zackwag/ha-pgw/commit/008c554f1c2187265e4c74aff796541462e4bc90))
+
 ## [1.4.4](https://github.com/zackwag/ha-pgw/compare/v1.4.3...v1.4.4) (2026-11-18)
 
 
