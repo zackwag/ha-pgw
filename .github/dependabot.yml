@@ -10,11 +10,20 @@ updates:
   - package-ecosystem: "pip"
     directory: "/"
     schedule:
+      day: "saturday"
+      time: "06:00"
+      timezone: "America/New_York"
       interval: "weekly"
+    cooldown:
+      default-days: 7
     commit-message:
       prefix: "chore"
       prefix-development: "build"
       include: "scope"
+    ignore:
+      # Remove along with the habluetooth pin in pyproject.toml.
+      - dependency-name: "habluetooth"
+        versions: [">=10"]
     groups:
       production:
         dependency-type: "production"
@@ -26,7 +35,12 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
+      day: "saturday"
+      time: "06:00"
+      timezone: "America/New_York"
       interval: "weekly"
+    cooldown:
+      default-days: 7
     commit-message:
       prefix: "ci"
       include: "scope"
