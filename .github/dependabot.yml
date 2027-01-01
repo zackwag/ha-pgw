@@ -20,6 +20,10 @@ updates:
       prefix: "chore"
       prefix-development: "build"
       include: "scope"
+    ignore:
+      # Remove along with the habluetooth pin in pyproject.toml.
+      - dependency-name: "habluetooth"
+        versions: [">=10"]
     groups:
       production:
         dependency-type: "production"
